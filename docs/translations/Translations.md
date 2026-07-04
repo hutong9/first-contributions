@@ -86,3 +86,6 @@
 | <img alt="Kurdî" title="Kurdî (Kurdish)" src="https://upload.wikimedia.org/wikipedia/commons/3/35/Flag_of_Kurdistan.svg" width="22"> | [Kurdî](README.kr.md) |
 | <img alt="Javanese" title="Javanese" src="https://flagcdn.com/id.svg" width="22"> | [Javanese](README.jv.md) |
 | <img title="Монгол хэл" alt="Монгол хэл" src="https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/mn.svg" width="22"> | [Монгол хэл](README.mn.md) |
+| <img alt="Kiswahili" title="Kiswahili" src="https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/tz.svg" width="22"> | [Kiswahili](README.sw.md) |
+| <img alt="Kinyarwanda" title="Kinyarwanda" src="https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/rw.svg" width="22"> | [Kinyarwanda](README.rw.md) |
+| <img alt="کٲشُر (Arabic)" title="کٲشُر (Arabic)" src="https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/in.svg" width="22"> | [کٲشُر (Arabic)](README.ks_Arab.md) |
